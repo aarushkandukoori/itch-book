@@ -22,7 +22,7 @@ Apple M4, 24 GB, macOS, clang `-O2`, shared laptop busy with other jobs, no core
 | holdout | map | 62.9 (60.8-70.3) | 416.7 | 875.0 |
 | holdout | flat | 49.5 (47.5-56.8) | 333.3 | 750.0 |
 
-The array is about 1.25 times faster on average (1.23 dev, 1.27 holdout). Per-event p99 and p99.9 differ by one to three timer ticks, too coarse to call. Events over 1 microsecond are about twice as common with the map (0.035% against 0.016% in dev, 0.069% against 0.036% in holdout), perhaps from memory allocation. 83% of events touch one of the three best price levels, so the array stays cheap.
+The array is about 1.25 times faster on average (1.23 dev, 1.27 holdout). Per-event p99 and p99.9 differ by at most three timer ticks, too coarse to call. Events over 1 microsecond are about twice as common with the map (0.035% against 0.016% in dev, 0.069% against 0.036% in holdout), perhaps from memory allocation. 83% of events touch one of the three best price levels, so the array stays cheap.
 
 ![](figures/latency_ccdf.png)
 ![](figures/level_rank.png)
