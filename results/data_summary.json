@@ -1,0 +1,19 @@
+{
+  "messages": 4071416,
+  "book_events": 3826921,
+  "adds": 1606484,
+  "replaces": 198705,
+  "removes": 2021732,
+  "last_timestamp_hours_after_midnight": 8.8940,
+  "stocks_touched": 7537,
+  "unknown_order_messages": 0,
+  "top_of_book_mismatches": 0,
+  "final_state_differences": 0,
+  "level_shares_minus_order_shares": 0,
+  "zero_share_levels": 0,
+  "events_with_both_sides": 3733803,
+  "crossed_or_locked_after_event": 5,
+  "mean_levels_in_touched_book": 20.57,
+  "max_bid_levels": 168,
+  "max_ask_levels": 106
+}

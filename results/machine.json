@@ -1,0 +1,11 @@
+{
+  "cpu": "Apple M4",
+  "logical_cpus": "10",
+  "memory_gb": 24.0,
+  "l1d_cache_kb": 64,
+  "l2_cache_kb": 4096,
+  "os": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.3.19.1)",
+  "compile_flags": "-std=c++20 -O2",
+  "note": "shared laptop, other programs were running, no core pinning"
+}
